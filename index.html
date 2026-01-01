@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Sana Özel</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+      width: 300px;
+    }
+    #note {
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h3>Tanıştığımız günün tarihi nedir?</h3>
+  <input type="text" id="answer" placeholder="GG.AA.YYYY">
+  <br><br>
+  <button onclick="check()">Aç</button>
+
+  <div id="note">
+    <p>
+     notum bu HSLDNSKDKSKDKDSKDSLDOSM
+      DKSKDMSKDLSMDKSLDDM
+    </p>
+  </div>
+</div>
+
+<script>
+  function check() {
+    const correctAnswer = "03.05.2023"; // ← BURAYA TARİH
+    const userAnswer = document.getElementById("answer").value;
+
+    if (userAnswer === correctAnswer) {
+      document.getElementById("note").style.display = "block";
+    } else {
+      alert("Bir daha düşün 💭");
+    }
+  }
+</script>
+
+</body>
+</html>
